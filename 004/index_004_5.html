@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 5</title>
+</head>
+
+<body>
+    <pre>
+        Завдання:
+        Виконайте завдання відповідно коментарів у коді.
+    </pre>
+    <script>
+        let product1 = "Папір офісний А4, 80 г/м2, 500 л";
+        let product2 = "Біндері для паперу 51 мм";
+        let product3 = "Ручка кулькова синя";
+
+        let productPrice1 = 280.25;
+        let productPrice2 = 56;
+        let productPrice3 = 12.50;
+
+        // Виведіть на екран скільки користувачу потрібно заплатит за кожний продукт окремо та разом за всі продукти
+        // використовуйте форматований вивід
+
+        let productQuantity1 = +prompt(`Вкажіть кількість продуктів '${product1}', ціна ${productPrice1.toFixed(2)} грн.`, 0);
+        let productCost1 = productQuantity1 * productPrice1;
+        alert("Вартість замовленного Вами продукту " + product1 + " (" + productQuantity1 + " шт.) складає " + productCost1.toFixed(2) + " грн.");
+
+        let productQuantity2 = +prompt(`Вкажіть кількість продуктів '${product2}', ціна ${productPrice2.toFixed(2)} грн.`, 0);
+        let productCost2 = productQuantity2 * productPrice2;
+        alert("Вартість замовленного Вами продукту " + product2 + " (" + productQuantity2 + " шт.) складає " + productCost2.toFixed(2) + " грн.");
+
+        let productQuantity3 = +prompt(`Вкажіть кількість продуктів '${product3}', ціна ${productPrice3.toFixed(2)} грн.`, 0);
+        let productCost3 = productQuantity3 * productPrice3;
+        alert("Вартість замовленного Вами продукту " + product3 + " (" + productQuantity3 + " шт.) складає " + productCost3.toFixed(2) + " грн.");
+
+        let totalCost = productCost1 + productCost2 + productCost3;
+
+        alert("Загальна вартість замовленої Вами канцелярської продукції складає: " + totalCost.toFixed(2) + " грн.");
+    </script>
+</body>
+
+</html>
