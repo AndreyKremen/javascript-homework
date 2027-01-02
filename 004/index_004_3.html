@@ -18,11 +18,16 @@
     <script>
         let productPrice = 101.5; // ціна товару
         let productQuantity = 50; // кількість одиниць товару на складі
-        let productNecessary = +prompt("Скільки одиниць товару Вам потрібно? (доступно " + productQuantity + " одиниць)", [3]);
+        let productNecessary = +prompt(`Скільки одиниць товару Вам потрібно? (доступно ${productQuantity} одиниць).`, [3]);
+
+        if (productNecessary > productQuantity) {
+            productNecessary = +prompt(`Нажаль на тепер, ми не маємо можливості задовільнити Ваші потреби в повному обсязі, бо на складі залишилось ${productQuantity} одиниць товару. Оберіть, будь ласка, меньшу кількість.`, [3]);
+        }
+
         let productCost = productPrice * productNecessary;
-        alert("Вартість Вашого заказу: " + productCost.toFixed(2) + " грн.");
+        alert(`Вартість Вашого заказу: ${productCost.toFixed(2)} грн.`);
         let productStock = productQuantity - productNecessary;
-        alert("На складі залишилось " + productStock + " одиниць товару.");
+        alert(`На складі залишилось ${productStock} одиниць товару.`);
     </script>
 </body>
 
