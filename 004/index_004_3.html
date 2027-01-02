@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 3</title>
+</head>
+
+<body>
+    <pre>
+        Завдання:
+        1) запитайте у користувача скільки одиниць товару він хоче придбати
+        2) виведіть на екран яку сумму повинен внести користувач з урахуванням кількості одиниць, що купується. 
+        3) виведіть на екран скільки одиниць товару залишиться на складі після покупки.
+    </pre>
+
+    <script>
+        let productPrice = 101.5; // ціна товару
+        let productQuantity = 50; // кількість одиниць товару на складі
+        let productNecessary = +prompt(`Скільки одиниць товару Вам потрібно? (доступно ${productQuantity} одиниць).`, [3]);
+
+        if (productNecessary > productQuantity) {
+            productNecessary = +prompt(`Нажаль на тепер, ми не маємо можливості задовільнити Ваші потреби в повному обсязі, бо на складі залишилось ${productQuantity} одиниць товару. Оберіть, будь ласка, меньшу кількість.`, [3]);
+        }
+
+        let productCost = productPrice * productNecessary;
+        alert(`Вартість Вашого заказу: ${productCost.toFixed(2)} грн.`);
+        let productStock = productQuantity - productNecessary;
+        alert(`На складі залишилось ${productStock} одиниць товару.`);
+    </script>
+</body>
+
+</html>

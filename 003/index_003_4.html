@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 4</title>
+</head>
+
+<body>
+    <pre>
+        Завдання:
+        Виконайте завдання відповідно коментарів у коді.
+    </pre>
+
+    <script>
+        let productName1 = "Крупа гречана (1 кг.)";
+        let productName2 = "Цукор пісок   (1 кг.)";
+        let productName3 = "Сіль морська  (1 кг.)";
+
+        let productPrice1 = 101.5; // ціна 1го продукту
+        let productPrice2 = 50.25; // ціна 2го продукту
+        let productPrice3 = 10.11; // ціна 3го продукту
+
+        let productQuantity1 = 5; // кількість одениць 1го продукту 
+        let productQuantity2 = 9; // кількість одениць 2го продукту 
+        let productQuantity3 = 15; // кількість одениць 3го продукту 
+        // Виведіть на екран:
+        // 1) Середню ціну на продукти
+        let averagePrice = (productPrice1 + productPrice2 + productPrice3) / 3;
+        alert("Середня ціна на продукти " + averagePrice.toFixed(2) + " грн.");
+        // 2) Загальну вартість всіх продуктів, які є на складі
+        let total = productPrice1 * productQuantity1 + productPrice2 * productQuantity2 + productPrice3 * productQuantity3;
+        let totalCost = total.toLocaleString('uk-UA', {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        });
+        alert("Загальна вартість всіх продуктів, які є на складі " + totalCost + " грн.");
+
+        // Вивід Товарної накладної в console 
+
+        console.log("ТОВ АТБ - Маркет ПРОДУКТИ 86");
+        console.log("Україна, Полтавська обл., м.Кременчук, вул. Iгоря Сердюка, 11  ");
+        console.log("ПН 304872104175  ");
+        console.log("ТОВАРНА НАКЛАДНА");
+        console.log("--------------------------------------------------------------------");
+        console.log("|  №  |  НАІМЕНУВАННЯ ТОВАРУ  | Кіл.шт.| Вартість грн.|  Сума грн. |");
+        console.log("--------------------------------------------------------------------");
+        console.log("|  1  |", productName1, "|   ",
+            productQuantity1, "  |   ",
+            productPrice1.toFixed(2), "   |  ",
+            (productQuantity1 * productPrice1).toFixed(2), "  |");
+        console.log("|  2  |", productName2, "|   ",
+            productQuantity2, "  |    ",
+            productPrice2.toFixed(2), "   |  ",
+            (productQuantity2 * productPrice2).toFixed(2), "  |");
+        console.log("|  3  |", productName3, "|  ",
+            productQuantity3, "  |    ",
+            productPrice3.toFixed(2), "   |  ",
+            (productQuantity3 * productPrice3).toFixed(2), "  |");
+        console.log("--------------------------------------------------------------------");
+        console.log("|                                   ЗАГАЛЬНА ВАРТІСТЬ |", totalCost, "  |")
+        console.log("--------------------------------------------------------------------");
+        console.log("|                                    СЕРЕДНЯ ВАРТІСТЬ |   ", averagePrice.toFixed(2), "  |")
+        console.log("--------------------------------------------------------------------");
+    </script>
+</body>
+
+</html>
